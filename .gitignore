@@ -1,0 +1,10 @@
+﻿# Generated media (large)
+video/
+video_assets/
+tiktok/
+__pycache__/
+*.pyc
+*.wav
+*.mp3
+*.mp4
+*.png
